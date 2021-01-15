@@ -27,11 +27,17 @@ and clone/download MBF Framework to a directory of your choice
 
 ## Third Step: Download Compiler and Debugger Pack for you fpcupdeluxe installation
 
-Todo: MacOSX Binutils+GDB Pack
-Todo: MacOSX FPC Pack for FPC 3.2
-Todo: Win64 Binutils+GDB Pack
-Todo: Win64 FPC Pack for FPC 3.2
-Todo: LinuxX64 FPC Pack for FPC 3.2
+### Windows:
+[Binutils for arm-embedded](http://temp.michael-ring.org/binutils-gdb-arm-embedded-win64.zip)
+[FPC Pack for arm-embedded](http://temp.michael-ring.org/fpc-arm-embedded-3.2-fixes-win64.zip)
+
+### MacOSX
+Todo
+
+### Linux
+Todo
+
+Unzip the downloaded files inside of the fpcupdeluxe-mbf directory.
 
 There are also patches available so that you can patch and build a compiler on your own, but the easiest way is to just download the packs and to install them inside of your fpcupdeluxe installation
 
