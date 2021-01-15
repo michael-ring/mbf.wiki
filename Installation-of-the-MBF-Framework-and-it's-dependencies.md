@@ -22,6 +22,17 @@ More information on fpcupdeluxe can be found here:
 
 [Home of mbf on GitHub](https://github.com/michael-ring/mbf)
 
+## Third Step: Download Compiler and Debugger Pack for you fpcupdeluxe installation
+
+Todo: MacOSX Binutils+GDB Pack
+Todo: MacOSX FPC Pack
+Todo: Windows Binutils+GDB Pack
+Todo: Windows FPC Pack
+Todo: Linux Binutils+GDB Pack
+Todo: Linux FPC Pack
+
+There are also patches available so that you can patch and build a compiler on your own, but the easiest way is to just download the packs and to install them inside of your fpcupdeluxe installation
+
 
 
 
