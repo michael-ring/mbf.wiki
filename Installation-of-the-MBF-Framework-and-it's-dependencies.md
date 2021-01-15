@@ -42,9 +42,9 @@ Open the fpc.cfg file located here:
 
 with your favorite editor and search for those lines:
 
-`-FuC:\fpcupdeluxe\fpc\units\$fpctarget
--FuC:\fpcupdeluxe\fpc\units\$fpctarget\*
--FuC:\fpcupdeluxe\fpc\units\$fpctarget\rtl`
+`-FuC:\fpcupdeluxe\fpc\units\$fpctarget__
+  -FuC:\fpcupdeluxe\fpc\units\$fpctarget\*__
+  -FuC:\fpcupdeluxe\fpc\units\$fpctarget\rtl`
 
 and add this line:
 
