@@ -60,16 +60,16 @@ Open the fpc.cfg file located here:
 
 with your favorite editor and search for those lines:
 
-    -Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget
-    -Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/*
-    -Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/rtl
+    -Fu/Users/XXXXX/fpcupdeluxe/fpc/units/$fpctarget
+    -Fu/Users/XXXXX/fpcupdeluxe/fpc/units/$fpctarget/*
+    -Fu/Users/XXXXX/fpcupdeluxe/fpc/units/$fpctarget/rtl
 
 and add this line:
 
-    -Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/$fpcsubarch/rtl`
+    -Fu/Users/XXXXX/fpcupdeluxe/fpc/units/$fpctarget/$fpcsubarch/rtl`
 
 please do this for all occurances in the file, however I could only find one in my file
 
-Please note that you have to substitute the '/Users/ring' part of the path with the actual path of your $HOME.
+****Please note that you have to substitute the '/Users/XXXXX' part of the path with the actual path of your $HOME.
 
  
