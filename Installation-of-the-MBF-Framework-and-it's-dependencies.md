@@ -45,6 +45,7 @@ Open the fpc.cfg file located here:
 
 with your favorite editor and search for those lines:
 
+    # searchpath for units and other system dependent things
     -FuC:\fpcupdeluxe-mbf\fpc\units\$fpctarget
     -FuC:\fpcupdeluxe-mbf\fpc\units\$fpctarget\*
     -FuC:\fpcupdeluxe-mbf\fpc\units\$fpctarget\rtl
@@ -52,8 +53,6 @@ with your favorite editor and search for those lines:
 and add this line:
 
     -FuC:\fpcupdeluxe-mbf\fpc\units\$fpctarget\$fpcsubarch\rtl
-
-please do this for all occurances in the file (I found 3 occurances)
 
 ### MacOSX:
 
@@ -70,8 +69,6 @@ with your favorite editor and search for those lines:
 and add this line:
 
     -Fu/Users/XXXXX/fpcupdeluxe-mbf/fpc/units/$fpctarget/$fpcsubarch/rtl`
-
-please do this for all occurances in the file, however I could only find one in my file
 
 **Please note that you have to substitute the '/Users/XXXXX' part of the path with the actual path of your $HOME.**
 
