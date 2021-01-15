@@ -11,3 +11,19 @@ Open Lazarus Options and navigate to Debugger and activate the Debugger backend 
 
 Now fill in the options as seen on this screenshot, most values can stay with their default values:
 
+[[images/IDE-Options.png]]
+
+## Second Step:
+Now install J-Link Package for your platform from Segger's website:
+
+[https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack](J-Link Software Pack)
+
+and install the software.
+
+When done start the J-Link GDBServer and configure it for your Controller:
+
+[[images/J-LinkConfig.png]]
+
+Hit OK and you are ready to debug your code from within Lazarus.
+
+One Hint: Debugging works OK for small projects but for low-level Debugging and a more stable interface there are alternatives which are described in other articles in this Wiki
