@@ -8,7 +8,7 @@ Download latest fpcupdeluxe here:
 
 [Download latest fpcupdeluxe release](https://github.com/LongDirtyAnimAlf/fpcupdeluxe/releases)
 
-Select the current stable fpc version and stable Lazarus or, if you prefer, trunk version of lazarus.
+Select the current stable fpc version and stable Lazarus or, if you prefer, trunk version of Lazarus.
 
 Then select C:\fpcupdeluxe or $HOME/fpcupdeluxe as the installation target and hit the button to build both fpc and lazarus.
 
