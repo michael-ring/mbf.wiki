@@ -55,8 +55,8 @@ please do this for all occurances in the file (I found 3 occurances)
 ### MacOSX:
 
 Open the fpc.cfg file located here:
-    $HOME/fpcupdeluxe/fpc/bin/x86_64-darwin/fpc.cfg
 
+    $HOME/fpcupdeluxe/fpc/bin/x86_64-darwin/fpc.cfg
 
 with your favorite editor and search for those lines:
 
@@ -70,6 +70,8 @@ and add this line:
 
 please do this for all occurances in the file, however I could only find one in my file
 
-****Please note that you have to substitute the '/Users/XXXXX' part of the path with the actual path of your $HOME.
+**Please note that you have to substitute the '/Users/XXXXX' part of the path with the actual path of your $HOME.**
 
- 
+### Linux:
+
+ToDo
