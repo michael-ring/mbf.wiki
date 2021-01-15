@@ -18,7 +18,10 @@ More information on fpcupdeluxe can be found here:
 
 [FpcUpDeluxe Wiki](https://wiki.lazarus.freepascal.org/fpcupdeluxe)
 
-## Second Step: Clone MBF Framework from github to a directory of your choice:
+## Second Step: Clone/Download MBF Framework:
+
+Go to MBF's github page (Actually, when reading this you are already here very close)
+and clone/download MBF Framework to a directory of your choice
 
 [MBF Framework on GitHub](https://github.com/michael-ring/mbf)
 
