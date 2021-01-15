@@ -10,7 +10,7 @@ Download latest fpcupdeluxe here:
 
 Select the current stable fpc version and stable Lazarus or, if you prefer, trunk version of Lazarus.
 
-Then select C:\fpcupdeluxe or $HOME/fpcupdeluxe as the installation target and hit the button to build both fpc and lazarus.
+Then select C:\fpcupdeluxe-mbf or $HOME/fpcupdeluxe-mbf as the installation target and hit the button to build both fpc and lazarus.
 
 For now, do not install anything else, especially do not install the embedded support as this part is currently limited to support for armv6m targets.
 
@@ -38,17 +38,17 @@ The provided fpc pack provides support for several architectures (armv6m, armv7m
 ### Windows:
 Open the fpc.cfg file located here:
 
-    C:\fpcupdeluxe\fpc\bin\x86_64-win64\fpc.cfg
+    C:\fpcupdeluxe-mbf\fpc\bin\x86_64-win64\fpc.cfg
 
 with your favorite editor and search for those lines:
 
-    -FuC:\fpcupdeluxe\fpc\units\$fpctarget
-    -FuC:\fpcupdeluxe\fpc\units\$fpctarget\*
-    -FuC:\fpcupdeluxe\fpc\units\$fpctarget\rtl
+    -FuC:\fpcupdeluxe-mbf\fpc\units\$fpctarget
+    -FuC:\fpcupdeluxe-mbf\fpc\units\$fpctarget\*
+    -FuC:\fpcupdeluxe-mbf\fpc\units\$fpctarget\rtl
 
 and add this line:
 
-    -FuC:\fpcupdeluxe\fpc\units\$fpctarget\$fpcsubarch\rtl
+    -FuC:\fpcupdeluxe-mbf\fpc\units\$fpctarget\$fpcsubarch\rtl
 
 please do this for all occurances in the file (I found 3 occurances)
 
@@ -56,17 +56,17 @@ please do this for all occurances in the file (I found 3 occurances)
 
 Open the fpc.cfg file located here:
 
-    $HOME/fpcupdeluxe/fpc/bin/x86_64-darwin/fpc.cfg
+    $HOME/fpcupdeluxe-mbf/fpc/bin/x86_64-darwin/fpc.cfg
 
 with your favorite editor and search for those lines:
 
-    -Fu/Users/XXXXX/fpcupdeluxe/fpc/units/$fpctarget
-    -Fu/Users/XXXXX/fpcupdeluxe/fpc/units/$fpctarget/*
-    -Fu/Users/XXXXX/fpcupdeluxe/fpc/units/$fpctarget/rtl
+    -Fu/Users/XXXXX/fpcupdeluxe-mbf/fpc/units/$fpctarget
+    -Fu/Users/XXXXX/fpcupdeluxe-mbf/fpc/units/$fpctarget/*
+    -Fu/Users/XXXXX/fpcupdeluxe-mbf/fpc/units/$fpctarget/rtl
 
 and add this line:
 
-    -Fu/Users/XXXXX/fpcupdeluxe/fpc/units/$fpctarget/$fpcsubarch/rtl`
+    -Fu/Users/XXXXX/fpcupdeluxe-mbf/fpc/units/$fpctarget/$fpcsubarch/rtl`
 
 please do this for all occurances in the file, however I could only find one in my file
 
