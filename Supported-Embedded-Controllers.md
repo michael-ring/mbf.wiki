@@ -6,6 +6,8 @@ STM32F3xx
 
 STM32F4xx
 
+STM32L4xx
+
 SAMD21
 
 and there is partial support for
