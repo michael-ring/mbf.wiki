@@ -38,36 +38,35 @@ The provided fpc pack provides support for several architectures (armv6m, armv7m
 ### Windows:
 Open the fpc.cfg file located here:
 
-`C:\fpcupdeluxe\fpc\bin\x86_64-win64\fpc.cfg`
+    C:\fpcupdeluxe\fpc\bin\x86_64-win64\fpc.cfg
 
 with your favorite editor and search for those lines:
 
-`-FuC:\fpcupdeluxe\fpc\units\$fpctarget__
-  -FuC:\fpcupdeluxe\fpc\units\$fpctarget\*__
-  -FuC:\fpcupdeluxe\fpc\units\$fpctarget\rtl`
+    -FuC:\fpcupdeluxe\fpc\units\$fpctarget
+    -FuC:\fpcupdeluxe\fpc\units\$fpctarget\*
+    -FuC:\fpcupdeluxe\fpc\units\$fpctarget\rtl
 
 and add this line:
 
-`-FuC:\fpcupdeluxe\fpc\units\$fpctarget\$fpcsubarch\rtl`
+    -FuC:\fpcupdeluxe\fpc\units\$fpctarget\$fpcsubarch\rtl
 
 please do this for all occurances in the file (I found 3 occurances)
 
 ### MacOSX:
 
 Open the fpc.cfg file located here:
-$HOME/fpcupdeluxe/fpc/bin/x86_64-darwin/fpc.cfg
+    $HOME/fpcupdeluxe/fpc/bin/x86_64-darwin/fpc.cfg
 
 
 with your favorite editor and search for those lines:
 
-`-Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget
--Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/*
--Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/rtl
-`
+    -Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget
+    -Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/*
+    -Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/rtl
 
 and add this line:
 
-`-Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/$fpcsubarch/rtl`
+    -Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/$fpcsubarch/rtl`
 
 please do this for all occurances in the file, however I could only find one in my file
 
