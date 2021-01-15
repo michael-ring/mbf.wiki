@@ -6,7 +6,7 @@ When you are new to programming embedded controllers with FreePascal then best f
 
 Download latest fpcupdeluxe here:
 
-[Download latest fpcupdeluxe release](https://github.com/LongDirtyAnimAlf/fpcupdeluxe/releases)
+[fpcupdeluxe releases on github](https://github.com/LongDirtyAnimAlf/fpcupdeluxe/releases)
 
 Select the current stable fpc version and stable Lazarus or, if you prefer, trunk version of Lazarus.
 
@@ -20,20 +20,57 @@ More information on fpcupdeluxe can be found here:
 
 ## Second Step: Clone MBF Framework from github to a directory of your choice:
 
-[Home of mbf on GitHub](https://github.com/michael-ring/mbf)
+[MBF Framework on GitHub](https://github.com/michael-ring/mbf)
 
 ## Third Step: Download Compiler and Debugger Pack for you fpcupdeluxe installation
 
 Todo: MacOSX Binutils+GDB Pack
-Todo: MacOSX FPC Pack
-Todo: Windows Binutils+GDB Pack
-Todo: Windows FPC Pack
-Todo: Linux Binutils+GDB Pack
-Todo: Linux FPC Pack
+Todo: MacOSX FPC Pack for FPC 3.2
+Todo: Win64 Binutils+GDB Pack
+Todo: Win64 FPC Pack for FPC 3.2
+Todo: LinuxX64 FPC Pack for FPC 3.2
 
 There are also patches available so that you can patch and build a compiler on your own, but the easiest way is to just download the packs and to install them inside of your fpcupdeluxe installation
 
+## Last Step: Minor Fixes in the fpcupdeluxe installation
+The provided fpc pack provides support for several architectures (armv6m, armv7m and armv7em) in one package. To make this work properly the fpc.cfg file located inside of the fpcdeluxe installation needs a small change to be able to find the proper libraries for building.
+
+### Windows:
+Open the fpc.cfg file located here:
+
+`C:\fpcupdeluxe\fpc\bin\x86_64-win64\fpc.cfg`
+
+with your favorite editor and search for those lines:
+
+`-FuC:\fpcupdeluxe\fpc\units\$fpctarget
+-FuC:\fpcupdeluxe\fpc\units\$fpctarget\*
+-FuC:\fpcupdeluxe\fpc\units\$fpctarget\rtl`
+
+and add this line:
+
+`-FuC:\fpcupdeluxe\fpc\units\$fpctarget\$fpcsubarch\rtl`
+
+please do this for all occurances in the file (I found 3 occurances)
+
+### MacOSX:
+
+Open the fpc.cfg file located here:
+$HOME/fpcupdeluxe/fpc/bin/x86_64-darwin/fpc.cfg
 
 
+with your favorite editor and search for those lines:
 
+`-Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget
+-Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/*
+-Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/rtl
+`
 
+and add this line:
+
+`-Fu/Users/ring/fpcupdeluxe/fpc/units/$fpctarget/$fpcsubarch/rtl`
+
+please do this for all occurances in the file, however I could only find one in my file
+
+Please note that you have to substitute the '/Users/ring' part of the path with the actual path of your $HOME.
+
+ 
