@@ -6,7 +6,9 @@ Use those products to debug boards that have a STM32 chip from ST. To use them t
 
 Use GDBServer from STMCube IDE
 
-use 
+[STM32CubeIDE](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-ides/stm32cubeide.html)
+
+or use 
 
 [Open source version of the STMicroelectronics STlink Tools](https://github.com/stlink-org/stlink)
 
@@ -26,4 +28,4 @@ http://openocd.org/[OpenOCD.org](http://openocd.org/)
 
 and (possibly better performance):
 
-[Raspi as Debug Probe](https://medium.com/@ly.lee/openocd-on-raspberry-pi-better-with-swd-on-spi-7dea9caeb590)
+[RaspberryPi as Debug Probe (SPI)](https://medium.com/@ly.lee/openocd-on-raspberry-pi-better-with-swd-on-spi-7dea9caeb590)
