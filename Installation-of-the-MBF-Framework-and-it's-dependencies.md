@@ -63,7 +63,8 @@ and add this line:
 
 The last thing to do is to doublecheck that all went well....
 
-Take the Path 
+Take the Path
+ 
     C:\fpcupdeluxe-mbf\fpc\units\$fpctarget\$fpcsubarch\rtl 
 
 and replace $fpctarget with 'arm-embedded' and $fpcsubarch with 'armv7m'
@@ -104,7 +105,7 @@ The last thing to do is to doublecheck that all went well....
 
 Take the Path 
 
-$HOME/fpcupdeluxe-mbf/fpc/units/$fpctarget/$fpcsubarch/rtl 
+    $HOME/fpcupdeluxe-mbf/fpc/units/$fpctarget/$fpcsubarch/rtl 
 
 and replace $fpctarget with 'arm-embedded' and $fpcsubarch with 'armv7m'
 
