@@ -12,7 +12,7 @@ or use
 
 [Open source version of the STMicroelectronics STlink Tools](https://github.com/stlink-org/stlink)
 
-## Black Magic Probe (can also be a ST-Link or ST-Link Clone)
+## Black Magic Probe (can also be flashed on a ST-Link or ST-Link Clone)
 
 [Black Magic Probe on github](https://github.com/blacksphere/blackmagic )
 
