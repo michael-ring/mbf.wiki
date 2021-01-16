@@ -18,7 +18,7 @@ or use
 
 ## OpenOCD
 
-http://openocd.org/[OpenOCD.org](http://openocd.org/)
+[OpenOCD.org](http://openocd.org/)
 
 [xPack OpenOCD](https://xpack.github.io/openocd/install/)
 
