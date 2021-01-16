@@ -79,7 +79,7 @@ Then change to the Directory
 
     C:\fpcupdeluxe-mbf\fpc\bin\x86_64-win64\
 
-and check that the file ppcrossarm.exe exists.
+and check that the file arm-embedded-as.exe exists.
 
 When all checks are done you should be ready to compile your first program.....
 
@@ -121,9 +121,9 @@ Then change to the directory
 
     $HOME/fpcupdeluxe-mbf/fpc/bin/x86_64-darwin
 
-and check that the file ppcarm exists:
+and check that the file arm-embedded-as exists:
 
-    ls -l $HOME/fpcupdeluxe-mbf/fpc/bin/x86_64-darwin/ppcarm
+    ls -l $HOME/fpcupdeluxe-mbf/fpc/bin/x86_64-darwin/arm-embedded-as
 
 When all checks are done you should be ready to compile your first program.....
 
