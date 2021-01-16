@@ -61,6 +61,27 @@ and add this line:
 
     -FuC:\fpcupdeluxe-mbf\fpc\units\$fpctarget\$fpcsubarch\rtl
 
+The last thing to do is to doublecheck that all went well....
+
+Take the Path 
+    C:\fpcupdeluxe-mbf\fpc\units\$fpctarget\$fpcsubarch\rtl 
+
+and replace $fpctarget with 'arm-embedded' and $fpcsubarch with 'armv7m'
+
+which will give you:
+
+    C:\fpcupdeluxe-mbf\fpc\units\arm-embedded\armv7m\rtl
+
+Check that this directory exists and that it contains system.ppu
+
+Then change to the Directory
+
+    C:\fpcupdeluxe-mbf\fpc\bin\x86_64-win64\
+
+and check that the file ppcrossarm.exe exists.
+
+When all checks are done you should be ready to compile your first program.....
+
 ### MacOSX:
 
 Open the fpc.cfg file located here:
@@ -78,6 +99,32 @@ and add this line:
     -Fu/Users/XXXXX/fpcupdeluxe-mbf/fpc/units/$fpctarget/$fpcsubarch/rtl`
 
 **Please note that you have to substitute the '/Users/XXXXX' part of the path with the actual path of your $HOME.**
+
+The last thing to do is to doublecheck that all went well....
+
+Take the Path 
+
+$HOME/fpcupdeluxe-mbf/fpc/units/$fpctarget/$fpcsubarch/rtl 
+
+and replace $fpctarget with 'arm-embedded' and $fpcsubarch with 'armv7m'
+
+which will give you:
+
+    $HOME/fpcupdeluxe-mbf/fpc/units/arm-embedded/armv7m/rtl
+
+Check that this directory exists and that it contains system.ppu:
+
+    ls -l $HOME/fpcupdeluxe-mbf/fpc/units/arm-embedded/armv7m/rtl/system.ppu
+
+Then change to the directory
+
+    $HOME/fpcupdeluxe-mbf/fpc/bin/x86_64-darwin
+
+and check that the file ppcarm exists:
+
+    ls -l $HOME/fpcupdeluxe-mbf/fpc/bin/x86_64-darwin/ppcarm
+
+When all checks are done you should be ready to compile your first program.....
 
 ### Linux:
 
