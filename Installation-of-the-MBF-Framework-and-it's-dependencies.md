@@ -28,9 +28,9 @@ and clone/download MBF Framework to a directory of your choice
 ## Third Step: Download Compiler and Debugger Pack for you fpcupdeluxe installation
 
 ### Windows:
-[Binutils for arm-embedded](http://temp.michael-ring.org/binutils-gdb-arm-embedded-win64.zip)
+[Binutils for arm-embedded (x86_64)](http://temp.michael-ring.org/binutils-gdb-arm-embedded-win64.zip)
 
-[FPC Pack for arm-embedded](http://temp.michael-ring.org/fpc-arm-embedded-3.2-fixes-win64.zip)
+[FPC Pack for arm-embedded (x86_64)](http://temp.michael-ring.org/fpc-arm-embedded-3.2-fixes-win64.zip)
 
 ### MacOSX
 [Binutils for arm-embedded (x86_64)](http://temp.michael-ring.org/binutils-gdb-arm-embedded-darwin-x86_64.zip)
