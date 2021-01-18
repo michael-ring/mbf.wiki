@@ -14,14 +14,22 @@ and, especially usefull, most of the Adafruit boards come with a quite nice uf2 
 
 https://learn.adafruit.com/bootloader-basics/bootloader-usage
 
+There is also a project of an uf2 bootloader for STM32F103x8 Boards (Bluepill):
+
+https://github.com/mmoskal/uf2-stm32f103
+
+Prebuilt binary:
+
+https://github.com/mmoskal/uf2-stm32f103/releases
+
+
 All those bootloaders share one common 'problem':
 
 To be able to work they need to run from address 0x08000000 (Flash start) and most of the time collide with the default startaddress of our own code which is also configured to run from the same start address.
 
 To solve this issue we have to tell the linker to link our program to another startaddress. 
 
-As an example, for the HID_Bootloader this new Start-Address is 0x08000800
-
+As an example, for the HID_Bootloader this new Start-Address is 0x08000800, for UF2 Bootloaders Start addresses vary, 0x08002000 (SAMD21) and 0x08004000 (SAMD51 or Bluepill) are often used.
 
 
 By adding this command:
