@@ -4,6 +4,10 @@ For this example we use Segger J-Link, a very affordable Debug Probe for Hobbist
 
 J-Link can be flashed on nearly all Nucleo or Discovery boards from ST.com and is also available as a flash update for a huge number of NXP Boards.
 
+The debugging experience highly depends on your workflow. Using breakpoints to navigate to the relevant code works a lot better than using single steping a lot, in my experience it does not take long until a singlestep gets misinterpreted and the app continues to run. 
+
+So I try to get close to the root cause of an issue and then try to use Breakpoints and a very limited number of stepping.
+
 Configuration inside of Lazarus is staightforward:
 
 ## First Step:
